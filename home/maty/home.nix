@@ -33,14 +33,18 @@ in {
     vlc
     bruno
     obs-studio
+    obsidian
 
     # CLI
     unzip
     file
+    bash
 
     # Randoms
     clang
     google-chrome
+    godot
+    qbittorrent
   ];
 
   # Version de la config, doit rester constante après première install

@@ -10,6 +10,7 @@ in {
     ../common.nix
     ../modules/sddm.nix
     ../modules/gui/DEs.nix
+    ../modules/docker.nix
   ];
   de = {
     enable = true;
@@ -61,6 +62,7 @@ in {
     enable = true;
     extraCompatPackages = [ pkgs.proton-ge-bin ];
   };
+  programs.nix-ld.enable = true;
   # Manager AMD gpu
   environment.systemPackages = with pkgs; [
     gparted
