@@ -6,6 +6,9 @@ type := if os() == "macos" { 'darwin' } else { 'os' }
 check:
     nix flake check
 
+update:
+    nix flake update
+
 # exemple: just n test -a
 nix *cmd='switch':
     nh {{ type }} {{ cmd }} .

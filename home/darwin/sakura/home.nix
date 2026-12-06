@@ -22,18 +22,19 @@ in
   };
 
   devEnvs = {
-    enable         = true; # Enable global dev environment
-    phpEnv.enable  = true;
-    nodeEnv.enable = true;
-    rustEnv.enable = true;
-    goEnv.enable   = true;
-    zigEnv.enable  = true;
-    odinEnv.enable = true;
-    haskellEnv.enable = true;
+    enable            = true; # Enable global dev environment
+    # goEnv.enable      = true;
+    # haskellEnv.enable = true;
+    nodeEnv.enable    = true;
+    odinEnv.enable    = true;
+    phpEnv.enable     = true;
+    rustEnv.enable    = true;
+    # zigEnv.enable     = true;
   };
 
   home.packages = with pkgs; [
     yt-dlp
+    gdb
   ];
 
   # https://home-manager-options.extranix.com/?query=programs.nh.flake&release=master
