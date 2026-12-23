@@ -25,10 +25,10 @@ end
 
 set_color $retc
 echo -n '┬─'
-if test -n "$IN_NIX_SHELL" #if we are in a nix-shell (not nix shell!) 
+if test -n "$IN_NIX_SHELL" #if we are in a nix-shell (not nix shell!)
     set_color -o red
     echo -n "<nix-shell>"
-else 
+else
   echo -n (prompt_login)
 end
 set_color -o green
@@ -138,6 +138,6 @@ set_color normal
 set_color $retc
 echo -n '╰─>'
 set_color -o yellow
-echo -n '$ '
+echo -n 'λ '
 set_color normal
 # end
